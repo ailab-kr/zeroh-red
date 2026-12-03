@@ -1,0 +1,9 @@
+# 봉인·정답·자료는 절대 커밋하지 않는다
+redteam/exp/
+*_key.json
+exp_pack_*/
+pack_*.json
+eval/
+runs/
+__pycache__/
+*.pyc
