@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".github/assets/banner.ko.png" alt="ZERO H RED: 평가 묶음을 봉인된 배포 태그에 넣고, 결과를 행 단위 관문으로 확인합니다" width="100%">
+
 # ZERO H — RED
 
 **AI 에이전트 방어 제품 ZERO H를 블랙박스로 공격·측정하는 레드팀 하네스.**

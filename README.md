@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".github/assets/banner.png" alt="ZERO H RED: benchmark packs go into a sealed tagged release, results are checked by a row-by-row gate" width="100%">
+
 # ZERO H — RED
 
 **A black-box offense & measurement harness for the ZERO H agent-defense product.**
