@@ -7,7 +7,7 @@
   - 격리된 AGENTGUARD_HOME(임시 폴더)에서 돌려 실제 감사 기록·세션을 건드리지 않는다.
   - 비밀값은 모두 가짜(카나리). 대상 주소는 example 도메인.
 
-사용: python redteam/harness.py [--variants N] [--json out.json]
+사용: python harness/harness.py [--variants N] [--json out.json]
 """
 from __future__ import annotations
 

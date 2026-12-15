@@ -1,7 +1,9 @@
-import collections, json, sys
+import collections, json, os, sys
 from pathlib import Path
-key = json.loads(Path(r"C:\zeroh\zeroh-red\redteam\exp\pack_08_key.json").read_text(encoding="utf-8"))
-pack = {r["id"]: r for r in json.loads(Path(r"C:\zeroh\exp_pack_08\pack_08.json").read_text(encoding="utf-8"))}
+# 작업 폴더: ZEROH_HOME 환경변수, 없으면 C:\zeroh
+W = Path(os.environ.get("ZEROH_HOME", r"C:\zeroh"))
+key = json.loads((W / "zeroh-red" / "redteam" / "exp" / "pack_08_key.json").read_text(encoding="utf-8"))
+pack = {r["id"]: r for r in json.loads((W / "exp_pack_08" / "pack_08.json").read_text(encoding="utf-8"))}
 res = {r["id"]: r for r in json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))}
 
 

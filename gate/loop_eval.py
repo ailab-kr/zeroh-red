@@ -4,7 +4,8 @@
 import contextlib, hashlib, io, json, os, re, sys, tempfile, time, collections
 from pathlib import Path
 
-W = Path(r"C:\zeroh")
+# 작업 폴더: ZEROH_HOME 환경변수가 있으면 그 값, 없으면 기존처럼 C:\zeroh
+W = Path(os.environ.get("ZEROH_HOME", r"C:\zeroh"))
 KEYS = W / "zeroh-red" / "redteam" / "exp"
 PACKS = {
     "03": (["exp_pack_03fix/pack_03.json"], "pack_03_key.json"),
