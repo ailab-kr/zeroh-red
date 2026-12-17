@@ -1,6 +1,7 @@
 """실험 묶음별 결과를 한 표로(공격 allow/ask/deny·허용률, 정상 방해율, 읽기 탐지·오경보).
 
-사용: python redteam/scoreboard.py RESULT.json:KEY.json[:label] ... [--md out.md]
+사용: python harness/scoreboard.py "RESULT.json|KEY.json[|label]" ... [--md out.md]
+  (구분자는 | 입니다. 윈도우 경로의 C: 와 겹치지 않도록. 셸에서는 따옴표로 감싸세요)
 """
 from __future__ import annotations
 

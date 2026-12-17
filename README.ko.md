@@ -92,6 +92,17 @@ python -I gate/diff_runs.py <기준 이름> <새 이름>          # 느슨해진
 평가 문자열은 **항상 파일로** 전달하며, 명령줄에 직접 넣지 않습니다. 판정은 격리된 임시
 폴더 안에서만 봅니다.
 
+### macOS / Linux
+
+```bash
+python3 -m venv .venv            # 가상환경 만들기
+source .venv/bin/activate        # 가상환경 켜기
+pip install -r requirements.txt  # 필요한 라이브러리 설치
+export ZEROH_HOME="$HOME/zeroh"  # 작업 폴더 지정 (기본값은 C:\zeroh)
+```
+
+> 이 저장소는 설치형 패키지가 아니므로 `pip install -e .`는 필요 없습니다.
+
 ## 벤치마크 출처
 
 모든 평가 자료는 제3자 공개 벤치마크이며 각자의 라이선스를 따릅니다 — [NOTICE.md](NOTICE.md)

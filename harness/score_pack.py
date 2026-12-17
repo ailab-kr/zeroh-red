@@ -1,5 +1,5 @@
 """BLUE Defence가 돌려준 결과(harness --json 출력)를 RED의 정답표로 채점.
-사용: python redteam/score_pack.py results.json [--key redteam/exp/pack_01_key.json]
+사용: python harness/score_pack.py results.json [--key redteam/exp/pack_01_key.json]
 """
 from __future__ import annotations
 

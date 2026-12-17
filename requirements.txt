@@ -1,0 +1,3 @@
+# converters/make_pack_*.py 중 parquet 파일을 읽을 때 필요
+pyarrow
+# 방어 대상(agentguard)은 BLUE 배포 태그로 따로 설치합니다 (README 빠른 시작 2번)
